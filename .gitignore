@@ -1,0 +1,14 @@
+# folders
+data/
+results/
+
+# Large genomics files
+*.fa
+*.fasta
+*.fastq
+*.fq
+*.gz
+*.bam
+*.sam
+*.vcf
+
